@@ -1,196 +1,242 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp"
-    android:background="#F5F5F5">
+    android:background="#FFFFFF"
+    android:padding="16dp">
 
-    <!-- Header -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="🌤️ weatherBuddy"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:textColor="#2196F3"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginBottom="8dp" />
-
-    <!-- User Email Display -->
-    <TextView
-        android:id="@+id/tvUserEmail"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Logged in as: user@example.com"
-        android:textSize="12sp"
-        android:textColor="#666"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginBottom="20dp" />
-
-    <!-- Weather Info Card -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:background="@android:color/white"
-        android:padding="16dp"
-        android:layout_marginBottom="20dp"
-        android:elevation="4dp"
-        android:backgroundTint="@android:color/white">
+        android:orientation="vertical">
+
+        <!-- Status Indicators -->
+        <TextView
+            android:id="@+id/tvApiStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Checking API status..."
+            android:background="#E3F2FD"
+            android:textColor="#0D47A1"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
 
         <TextView
-            android:id="@+id/tvLocation"
+            android:id="@+id/tvOfflineStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Offline Mode - Using cached data"
+            android:background="#FFF3E0"
+            android:textColor="#BF360C"
+            android:padding="12dp"
+            android:visibility="gone"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Loading Indicator -->
+        <ProgressBar
+            android:id="@+id/progressBar"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Durban, South Africa"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvLoadingStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading weather data..."
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:gravity="center"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp" />
+
+        <!-- User Info -->
+        <TextView
+            android:id="@+id/tvUserEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logged in as: user@example.com"
+            android:textSize="12sp"
+            android:textColor="#424242"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Weather Information -->
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Johannesburg, South Africa"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:textColor="#212121" />
+            android:textColor="#212121"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
 
         <TextView
             android:id="@+id/tvTemperature"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="21°C"
             android:textSize="48sp"
-            android:textStyle="bold"
             android:textColor="#212121"
-            android:layout_marginTop="8dp" />
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
 
         <TextView
             android:id="@+id/tvCondition"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Partly Cloudy"
             android:textSize="16sp"
-            android:textColor="#757575"
-            android:layout_marginTop="8px" />
+            android:textColor="#424242"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
 
-    </LinearLayout>
+        <!-- Weather Details -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
 
-    <!-- Navigation Buttons -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Quick Actions:"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="8dp" />
+            <TextView
+                android:id="@+id/tvHumidity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Humidity: 73%"
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp" />
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginBottom="16dp">
+            <TextView
+                android:id="@+id/tvWind"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Wind: 5 km/h"
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvFeelsLike"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Feels like: 21°C"
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvUVIndex"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="UV Index: 2.0"
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp" />
+
+        </LinearLayout>
+
+        <!-- Last Updated -->
+        <TextView
+            android:id="@+id/tvLastUpdated"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Last updated: 12:00"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Data Source -->
+        <TextView
+            android:id="@+id/tvDataSource"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📡 Data Source: OpenWeatherMap"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"
+            android:visibility="visible" />
+
+        <!-- Action Buttons -->
+        <Button
+            android:id="@+id/btnSwitchCity"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Switch City"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF" />
 
         <Button
             android:id="@+id/btnLocations"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:layout_margin="4dp"
-            android:text="📍 Locations"
-            android:backgroundTint="#2196F3"
-            android:textColor="@android:color/white"
-            android:textSize="14sp" />
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Locations"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF" />
 
         <Button
             android:id="@+id/btnForecast"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:layout_margin="4dp"
-            android:text="📅 Forecast"
-            android:backgroundTint="#4CAF50"
-            android:textColor="@android:color/white"
-            android:textSize="14sp" />
-
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginBottom="20dp">
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="10-Day Forecast"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF" />
 
         <Button
             android:id="@+id/btnAirQuality"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:layout_margin="4dp"
-            android:text="🌫️ Air Quality"
-            android:backgroundTint="#FF9800"
-            android:textColor="@android:color/white"
-            android:textSize="14sp" />
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Air Quality"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Settings"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#F57C00"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnLanguage"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Change Language"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#7B1FA2"
+            android:textColor="#FFFFFF" />
 
         <Button
             android:id="@+id/btnRefresh"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:layout_margin="4dp"
-            android:text="🔄 Refresh"
-            android:backgroundTint="#9C27B0"
-            android:textColor="@android:color/white"
-            android:textSize="14sp" />
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Refresh"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#388E3C"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Logout"
+            android:backgroundTint="#D32F2F"
+            android:textColor="#FFFFFF" />
 
     </LinearLayout>
-
-    <!-- Weather Details -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Weather Details:"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="8px" />
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:background="@android:color/white"
-        android:padding="16dp"
-        android:elevation="2dp"
-        android:backgroundTint="@android:color/white">
-
-        <TextView
-            android:id="@+id/tvHumidity"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="💧 Humidity: 73%"
-            android:textSize="14sp" />
-
-        <TextView
-            android:id="@+id/tvWind"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="💨 Wind: 5 km/h"
-            android:textSize="14sp" />
-
-    </LinearLayout>
-
-    <!-- Spacer to push logout button to bottom -->
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1" />
-
-    <!-- Logout Button -->
-    <Button
-        android:id="@+id/btnLogout"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="🚪 Logout"
-        android:backgroundTint="#FF5722"
-        android:textColor="@android:color/white"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:layout_marginTop="16dp"
-        android:padding="12dp" />
-
-</LinearLayout>
+</ScrollView>

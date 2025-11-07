@@ -1,3 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SAWeather</string>
+    <string name="app_name">Weather Buddy</string>
+    <string name="app_description">Your Personal Weather Companion</string>
+    <string name="weather_logo">Weather App Logo</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in_button">Sign In</string>
+    <string name="or_text">OR</string>
+    <string name="create_account_button">Create New Account</string>
+    <string name="terms_privacy">By continuing, you agree to our Terms and Privacy Policy</string>
+    <string name="logged_out_success">You have been logged out successfully</string>
+
+    <!-- Registration Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="fill_details">Fill in your details to get started</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="register_button">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_in_here">Sign In</string>
+    <string name="continue_with_google">Continue with Google</string>
+
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_afrikaans">Afrikaans</string>
+    <string name="language_zulu">Zulu</string>
+
+    <!-- Weather Terms -->
+    <string name="temperature">Temperature</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind_speed">Wind Speed</string>
+    <string name="feels_like">Feels like</string>
+    <string name="uv_index">UV Index</string>
+    <string name="last_updated">Last updated</string>
+    <string name="logged_in_as">Logged in as</string>
+    <string name="welcome_message">Welcome to SA Weather! 🎉</string>
+
+    <!-- Weather Alerts -->
+    <string name="high_temp_alert">High Temperature Warning</string>
+    <string name="high_temp_message">%s is experiencing high temperatures: %.1f°C. Stay hydrated!</string>
+    <string name="low_temp_alert">Low Temperature Warning</string>
+    <string name="low_temp_message">%s is experiencing low temperatures: %.1f°C. Dress warmly!</string>
+    <string name="high_uv_alert">High UV Warning</string>
+    <string name="high_uv_message">High UV index: %.1f. Use sun protection!</string>
+    <string name="high_wind_alert">High Wind Warning</string>
+    <string name="high_wind_message">Strong winds: %.1f km/h. Be careful!</string>
+
+    <!-- Status Messages -->
+    <string name="offline_mode">Offline Mode</string>
+    <string name="data_updated">Data successfully updated</string>
+    <string name="settings_saved">Settings successfully saved</string>
+    <string name="sync_complete">Sync Complete</string>
+    <string name="sync_complete_message">%d items synchronized</string>
+
+    <!-- Settings -->
+    <string name="language">Language</string>
+    <string name="temperature_unit">Temperature Unit</string>
+    <string name="notifications">Notifications</string>
+    <string name="alerts">Weather Alerts</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="save_settings">Save Settings</string>
+
+    <!-- Firebase -->
+    <string name="default_web_client_id">Your_Web_Client_ID_From_Firebase</string>
+
+    <!-- NEW: Error Messages and Status Texts -->
+    <string name="authentication_failed">Authentication failed: Unable to get ID token</string>
+    <string name="update_play_services">Please update Google Play Services</string>
+    <string name="network_error">Network error. Check your internet connection</string>
+    <string name="sign_in_cancelled">Sign in cancelled</string>
+    <string name="sign_in_failed">Sign in failed. Please try again</string>
+    <string name="google_signin_error">Error setting up Google Sign-In</string>
+    <string name="google_signin_start_error">Error starting Google Sign-In</string>
+    <string name="welcome_back_message">Welcome back, %s!</string>
+    <string name="invalid_email">Please enter a valid email address</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="forgot_password_coming_soon">Forgot password feature coming soon!</string>
+    <string name="invalid_email_password">Invalid email or password</string>
+    <string name="no_account_found">No account found with this email</string>
+    <string name="login_failed_generic">Login failed. Please try again</string>
+    <string name="navigation_failed">Navigation failed</string>
+    <string name="app_crashed">App crashed during startup</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="please_wait">Please wait…</string>
+    <string name="creating_account">Creating Account…</string>
 </resources>
