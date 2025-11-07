@@ -1,4 +1,4 @@
-package com.yourteam.saweather
+package com.example.saweather
 
 data class ForecastItem(
     val day: String,

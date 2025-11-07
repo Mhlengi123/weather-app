@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "909785770592",
+    "project_id": "weatherbuddy-e70da",
+    "storage_bucket": "weatherbuddy-e70da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909785770592:android:6e0d70987635163f237105",
+        "android_client_info": {
+          "package_name": "com.yourteam.saweather"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "909785770592-amk0qvffid9ag0c9fi1149rm3cj5k8f6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yourteam.saweather",
+            "certificate_hash": "19064ba226575bec9c3816eb789a0093b5dbe210"
+          }
+        },
+        {
+          "client_id": "909785770592-nv70fh1h9rnvusm6mr6s3993pgokie0d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3IKXfW_pBSbjsneNtaoJwrDazyYAwuPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "909785770592-nv70fh1h9rnvusm6mr6s3993pgokie0d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

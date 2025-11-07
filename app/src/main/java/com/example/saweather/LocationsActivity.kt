@@ -1,4 +1,4 @@
-package com.yourteam.saweather
+package com.example.saweather
 
 import android.content.Intent
 import android.graphics.Color
