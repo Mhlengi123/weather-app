@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Umngane Wezulu</string>
+    <string name="app_description">Umngane Wakho Wezulu</string>
+    <string name="weather_logo">Ilogo yesoftware yezulu</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Wamukelekile</string>
+    <string name="sign_in_to_continue">Ngena ngemvume ukuze uqhubeke</string>
+    <string name="email_hint">Ikheli le-imeyili</string>
+    <string name="password_hint">Iphasiwedi</string>
+    <string name="forgot_password">Ukhohlwe iphasiwedi?</string>
+    <string name="sign_in_button">Ngena Ngemvume</string>
+    <string name="or_text">NOMA</string>
+    <string name="create_account_button">Dala I-akhawunti Entsha</string>
+    <string name="terms_privacy">Ngokuqhubeka, uyavuma imigomo yethu kanye nenqubomgomo yobumfihlo</string>
+    <string name="logged_out_success">Uphume ngemvume ngempumelelo</string>
+
+    <!-- Registration Screen -->
+    <string name="create_account">Dala I-akhawunti</string>
+    <string name="fill_details">Gcwalisa imininingwane yakho ukuze uqale</string>
+    <string name="first_name">Igama Lokuqala</string>
+    <string name="last_name">Isibongo</string>
+    <string name="phone_number">Inombolo Yocingo</string>
+    <string name="email">I-imeyili</string>
+    <string name="password">Iphasiwedi</string>
+    <string name="register_button">Dala I-akhawunti</string>
+    <string name="already_have_account">Ingabe usunenziwe i-akhawunti?</string>
+    <string name="sign_in_here">Ngena ngemvume lapha</string>
+    <string name="continue_with_google">Qhubeka nge-Google</string>
+
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_afrikaans">Afrikaans</string>
+    <string name="language_zulu">Zulu</string>
+
+    <!-- Weather Terms -->
+    <string name="temperature">Izinga Lokushisa</string>
+    <string name="humidity">Umswakama</string>
+    <string name="wind_speed">Isivinini Somoya</string>
+    <string name="feels_like">Kuzwakala Njengo</string>
+    <string name="uv_index">I-UV Index</string>
+    <string name="last_updated">Ivuselelwe kokugcina</string>
+    <string name="logged_in_as">Ungene njengo</string>
+    <string name="welcome_message">Siyakwamukela ku-SA Weather! 🎉</string>
+
+    <!-- Weather Alerts -->
+    <string name="high_temp_alert">Isaziso Sokushisa Okuphezulu</string>
+    <string name="high_temp_message">%s inamazinga okushisa aphezulu: %.1f°C. Hlala unamandla!</string>
+    <string name="low_temp_alert">Isaziso Sokushisa Okuphansi</string>
+    <string name="low_temp_message">%s inamazinga okushisa aphansi: %.1f°C. Gqoka ngokufudumele!</string>
+    <string name="high_uv_alert">Isaziso Se-UV Ephezulu</string>
+    <string name="high_uv_message">I-UV index ephezulu: %.1f. Sebenzisa ukuvikelwa elangeni!</string>
+    <string name="high_wind_alert">Isaziso Somoya Onamandla</string>
+    <string name="high_wind_message">Umoya onamandla: %.1f km/h. Qaphela!</string>
+
+    <!-- Status Messages -->
+    <string name="offline_mode">Imodi engaxhunyiwe ku-inthanethi</string>
+    <string name="data_updated">Idatha ivuselelwe ngempumelelo</string>
+    <string name="settings_saved">Izilungiselelo zigcinwe ngempumelelo</string>
+    <string name="sync_complete">Ukuvumelanisa Kuqediwe</string>
+    <string name="sync_complete_message">Izinto ezingu-%d zivumelaniswe</string>
+
+    <!-- Settings -->
+    <string name="language">Ulimi</string>
+    <string name="temperature_unit">Iyunithi Lokushisa</string>
+    <string name="notifications">Izaziso</string>
+    <string name="alerts">Izaziso Zesimo Sezulu</string>
+    <string name="clear_cache">Sula I-Cache</string>
+    <string name="sync_now">Vumelanisa Manje</string>
+    <string name="save_settings">Gcina Izilungiselelo</string>
+
+    <!-- Firebase -->
+    <string name="default_web_client_id">Your_Web_Client_ID_From_Firebase</string>
+
+    <!-- NEW: Error Messages and Status Texts -->
+    <string name="authentication_failed">Ukuqinisekiswa kwehlulekile: Ayikwazi ukuthola i-ID token</string>
+    <string name="update_play_services">Sicela uvuselele i-Google Play Services</string>
+    <string name="network_error">Iphutha lenethiwekhi. Hlola ukuxhumeka kwe-inthanethi yakho</string>
+    <string name="sign_in_cancelled">Ukungena ngemvume kukhanseliwe</string>
+    <string name="sign_in_failed">Ukungena ngemvume kwehlulekile. Zama futhi</string>
+    <string name="google_signin_error">Iphutha ekusekeleni ukungena nge-Google</string>
+    <string name="google_signin_start_error">Iphutha ekuqaleni kokungena nge-Google</string>
+    <string name="welcome_back_message">Wamukelekile, %s!</string>
+    <string name="invalid_email">Sicela ufake ikheli le-imeyili elivumelekile</string>
+    <string name="fill_all_fields">Sicela ugcwalise zonke izinkambu</string>
+    <string name="forgot_password_coming_soon">Ifeksi yephasiwedi ekhohliwe iza kungekudala!</string>
+    <string name="invalid_email_password">I-imeyili engavumelekile noma iphasiwedi</string>
+    <string name="no_account_found">Ayikho i-akhawunti etholakele nale imeyili</string>
+    <string name="login_failed_generic">Ukungena ngemvume kwehlulekile. Zama futhi</string>
+    <string name="navigation_failed">Ukuzulazula kwehlulekile</string>
+    <string name="app_crashed">I-app iphukile ngesikhathi sokuqala</string>
+    <string name="signing_in">Ngena ngemvume…</string>
+    <string name="please_wait">Sicela ulinde…</string>
+    <string name="creating_account">Dala I-akhawunti…</string>
+</resources>

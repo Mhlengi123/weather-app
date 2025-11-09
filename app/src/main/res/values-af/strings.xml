@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weer Vriend</string>
+    <string name="app_description">Jou Persoonlike Weer Maat</string>
+    <string name="weather_logo">Weer App Logo</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welkom Terug</string>
+    <string name="sign_in_to_continue">Meld aan om voort te gaan</string>
+    <string name="email_hint">E-pos adres</string>
+    <string name="password_hint">Wagwoord</string>
+    <string name="forgot_password">Wagwoord vergeet?</string>
+    <string name="sign_in_button">Teken In</string>
+    <string name="or_text">OF</string>
+    <string name="create_account_button">Skep Nuwe Rekening</string>
+    <string name="terms_privacy">Deur voort te gaan, stem jy in tot ons Terme en Privaatheidsbeleid</string>
+    <string name="logged_out_success">Jy is suksesvol afgemeld</string>
+
+    <!-- Registration Screen -->
+    <string name="create_account">Skep Rekening</string>
+    <string name="fill_details">Vul jou besonderes in om te begin</string>
+    <string name="first_name">Voornaam</string>
+    <string name="last_name">Van</string>
+    <string name="phone_number">Telefoonnommer</string>
+    <string name="email">E-pos</string>
+    <string name="password">Wagwoord</string>
+    <string name="register_button">Skep Rekening</string>
+    <string name="already_have_account">Het jy reeds \'n rekening?</string>
+    <string name="sign_in_here">Teken hier in</string>
+    <string name="continue_with_google">Gaan voort met Google</string>
+
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_afrikaans">Afrikaans</string>
+    <string name="language_zulu">Zulu</string>
+
+    <!-- Weather Terms -->
+    <string name="temperature">Temperatuur</string>
+    <string name="humidity">Humiditeit</string>
+    <string name="wind_speed">Windspoed</string>
+    <string name="feels_like">Voel Soos</string>
+    <string name="uv_index">UV Indeks</string>
+    <string name="last_updated">Laas opgedateer</string>
+    <string name="logged_in_as">Aangemeld as</string>
+    <string name="welcome_message">Welkom by SA Weer! 🎉</string>
+
+    <!-- Weather Alerts -->
+    <string name="high_temp_alert">Hoë Temperatuur Waarskuwing</string>
+    <string name="high_temp_message">%s ervaar hoë temperature: %.1f°C. Bly hidreer!</string>
+    <string name="low_temp_alert">Lae Temperatuur Waarskuwing</string>
+    <string name="low_temp_message">%s ervaar lae temperature: %.1f°C. Trek warm aan!</string>
+    <string name="high_uv_alert">Hoë UV Waarskuwing</string>
+    <string name="high_uv_message">Hoë UV-indeks: %.1f. Gebruik sonskerm!</string>
+    <string name="high_wind_alert">Hoë Wind Waarskuwing</string>
+    <string name="high_wind_message">Sterk wind: %.1f km/h. Wees versigtig!</string>
+
+    <!-- Status Messages -->
+    <string name="offline_mode">Aflyn Modus</string>
+    <string name="data_updated">Data suksesvol opgedateer</string>
+    <string name="settings_saved">Instellings suksesvol gestoor</string>
+    <string name="sync_complete">Sinkronisasie Voltooi</string>
+    <string name="sync_complete_message">%d items gesinkroniseer</string>
+
+    <!-- Settings -->
+    <string name="language">Taal</string>
+    <string name="temperature_unit">Temperatuur Eenheid</string>
+    <string name="notifications">Kennisgewings</string>
+    <string name="alerts">Weer Waarskuwings</string>
+    <string name="clear_cache">Maak Kas Skoon</string>
+    <string name="sync_now">Sinkroniseer Nou</string>
+    <string name="save_settings">Stoor Instellings</string>
+
+    <!-- Firebase -->
+    <string name="default_web_client_id">Your_Web_Client_ID_From_Firebase</string>
+
+    <!-- NEW: Error Messages and Status Texts -->
+    <string name="authentication_failed">Verifikasie het misluk: Kan nie ID-token kry nie</string>
+    <string name="update_play_services">Dateer Google Play Services op</string>
+    <string name="network_error">Netwerkfout. Gaan jou internetverbinding na</string>
+    <string name="sign_in_cancelled">Aantekening gekanselleer</string>
+    <string name="sign_in_failed">Aantekening het misluk. Probeer weer</string>
+    <string name="google_signin_error">Fout met opstel van Google-aantekening</string>
+    <string name="google_signin_start_error">Fout met begin van Google-aantekening</string>
+    <string name="welcome_back_message">Welkom terug, %s!</string>
+    <string name="invalid_email">Voer \'n geldige e-posadres in</string>
+    <string name="fill_all_fields">Vul alle velde in</string>
+    <string name="forgot_password_coming_soon">Wagwoord vergeet funksie kom binnekort!</string>
+    <string name="invalid_email_password">Ongeldige e-pos of wagwoord</string>
+    <string name="no_account_found">Geen rekening gevind met hierdie e-pos</string>
+    <string name="login_failed_generic">Aantekening het misluk. Probeer weer</string>
+    <string name="navigation_failed">Navigasie het misluk</string>
+    <string name="app_crashed">Toepassing het tydens opstart gekras</string>
+    <string name="signing_in">Meld aan…</string>
+    <string name="please_wait">Wag asseblief…</string>
+    <string name="creating_account">Skep Rekening…</string>
+</resources>

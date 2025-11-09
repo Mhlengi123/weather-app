@@ -1,4 +1,4 @@
-package com.yourteam.saweather
+package com.example.saweather
 
 import com.google.gson.annotations.SerializedName
 
